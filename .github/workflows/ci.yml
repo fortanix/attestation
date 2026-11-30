@@ -9,6 +9,9 @@ on:
       - closed
       - opened
       - synchronize
+  merge_group:
+    types: [checks_requested]
+    branches: ["master"]
 
 permissions: {} # No permissions by default, individual jobs should set explicit permissions
 
